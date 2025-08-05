@@ -13,6 +13,8 @@
 * /teams/new - Form to create new team
 * /teams/:id - Individual team details page
 * /teams/:id/edit - Form to edit existing team
+* /teams/:id - Individual team details page (shows roster)
+* /teams/:id/players/add - Add player to team roster
 
 ##Player Research
 
