@@ -1,4 +1,4 @@
-Teams Routes (full crud)
+## Teams Routes 
 
 * GET /api/teams - get user's teams
 * POST /api/teams - create new team
@@ -6,7 +6,12 @@ Teams Routes (full crud)
 * PUT /api/teams/:id - update team info
 * DELETE /api/teams/:id - delete team
 
-Player Notes Routes (watchlist)
+## Team Roster Routes (NEW)
+* GET /api/teams/:id/players - Get team's roster
+* POST /api/teams/:id/players - Add player to team roster
+* DELETE /api/teams/:id/players/:playerId - Remove player from roster
+
+## Player Notes Routes (watchlist)
 
 * GET /api/player-notes - get all user's player notes
 * POST /api/player-notes - add player to watchlist
@@ -14,7 +19,7 @@ Player Notes Routes (watchlist)
 * PUT /api/player-notes/:id - edit player note
 * DELETE /api/player-notes/:id - remove from watchlist
 
-Trade Scenarios Routes
+## Trade Scenarios Routes
 
 * GET /api/trade-scenarios - get user's saved trade ideas
 * POST /api/trade-scenarios - create new trade scenario
@@ -22,7 +27,7 @@ Trade Scenarios Routes
 * PUT /api/trade-scenarios/:id - update trade (change players, notes etc)
 * DELETE /api/trade-scenarios/:id - delete trade idea
 
-Blog Posts Routes 
+## Blog Posts Routes 
 
 * GET /api/blog-posts - get all posts from everyone
 * POST /api/blog-posts - create new post
@@ -30,7 +35,7 @@ Blog Posts Routes
 * PUT /api/blog-posts/:id - edit post (only if you own it)
 * DELETE /api/blog-posts/:id - delete post (only if you own it)
 
-Notes:
+### Notes:
 
 * All routes except auth need user to be logged in
 * Users can only edit/delete their own stuff
