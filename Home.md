@@ -1,1 +1,1 @@
-Welcome to the fantasyIQ wiki!
+Welcome to the fantasyIQ wiki. The app I am building is for those fantasy football players who want to dominate their league with the best, most customizable insight you can get! Or, if you"re a beginner or just a casual fan of the game, we'd like to be your companion to guide you to victory, week in, and week out!
