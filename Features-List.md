@@ -35,14 +35,14 @@
 - **Delete:** Delete blog post
 - *Purpose: Community knowledge sharing and advice*
 
-## Stretch Features (If Time Allows)
-- Comments on blog posts (additional CRUD)
+## Extra Features (If Time Allows)
+- Comments on blog posts 
 - Basic search functionality for players and posts
 - Filter posts by category (sleepers, start/sit, trades)
 - Simple player comparison tool(an implementation i think would be really cool) 
 
 
-## Technology Focus
+## Tech Focus
 - Clean, responsive desktop design
 - Solid backend API with proper validation
 - User authentication and authorization
