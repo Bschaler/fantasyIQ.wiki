@@ -8,7 +8,7 @@
 
 ## Teams
 
-* As a fantasy player, I want to add my teams so the app knows what I'm working with
+* As a fantasy player, I want to add my teams so the app knows what I'm working with(will be very basic integration until i dive deeper into it, like importing directly from the fantasy apps so you dont have to manually add)
 * As someone in multiple leagues, I want to create separate team entries for each one
 * As a fantasy player, I want to edit my team info when things change in my league
 * As a user, I want to delete old teams when seasons end.... OR if my team sucks and I stop caring
