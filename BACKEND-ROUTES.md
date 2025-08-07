@@ -10,12 +10,9 @@
 * GET /api/teams/:id/players - Get team's roster
 * POST /api/teams/:id/players - Add player to team roster
 * DELETE /api/teams/:id/players/:playerId - Remove player from roster
-
-## Player Notes Routes (watchlist)
-
 * GET /api/player-notes - get all user's player notes
 * POST /api/player-notes - add player to watchlist
-* GET /api/player-notes/:id - get specific note (do I need this?)
+* GET /api/player-notes/:id - get specific note (unsure if necessary for mvp atleast)
 * PUT /api/player-notes/:id - edit player note
 * DELETE /api/player-notes/:id - remove from watchlist
 
