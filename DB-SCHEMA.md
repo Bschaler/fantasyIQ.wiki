@@ -9,3 +9,5 @@ team_players table:
 - position (QB, RB, WR, TE, K, DST)
 - nfl_team (optional)
 - created_at
+
+(May or may not use for MVP, although i think it would add A LOT to the site)
