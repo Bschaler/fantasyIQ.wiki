@@ -2,6 +2,7 @@ Redux State Shape
 
 
 Basic State Structure
+
 javascript{
   user: {
     currentUser: { id: 1, username: "john123", email: "john@email.com" },
